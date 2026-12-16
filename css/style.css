@@ -417,22 +417,15 @@ p {
   border-bottom: 0;
 }
 
-.focus-tags {
-  list-style: none;
+.focus-list {
+  list-style: disc;
   margin: 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+  padding-left: 1.25rem;
+  color: var(--text);
 }
 
-.focus-tags li {
-  padding: 0.25rem 0.75rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface);
-  font-size: 0.95rem;
-  color: var(--text);
+.focus-list li {
+  margin: 0.25rem 0;
 }
 
 .news {
