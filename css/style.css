@@ -417,6 +417,24 @@ p {
   border-bottom: 0;
 }
 
+.focus-tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.focus-tags li {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
 .news {
   list-style: none;
   margin: 0;
