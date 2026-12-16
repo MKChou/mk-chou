@@ -418,14 +418,17 @@ p {
 }
 
 .focus-list {
-  list-style: disc;
+  list-style: none;
   margin: 0;
-  padding-left: 1.25rem;
+  padding: 0;
   color: var(--text);
+  font-family: "Times New Roman", Times, "Noto Serif TC", serif;
+  font-size: 1.2rem;
+  font-weight: 700;
 }
 
 .focus-list li {
-  margin: 0.25rem 0;
+  margin: 0.3rem 0;
 }
 
 .news {
