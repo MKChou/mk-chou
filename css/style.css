@@ -424,7 +424,7 @@ p {
   color: var(--text);
   font-family: "Times New Roman", Times, "Noto Serif TC", serif;
   font-size: 1.2rem;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .focus-list li {
